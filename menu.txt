@@ -1,0 +1,10 @@
+1,Paneer Butter Masala,10
+2,Dal Makhani,8
+3,Chole Bhature,9
+4,Vegetable Biryani,10
+5,Garlic Naan,3
+6,Butter Roti,2
+7,Samosa,4
+8,Mango Lassi,4
+9,Masala Chai,3
+10,Gulab Jamun,5
